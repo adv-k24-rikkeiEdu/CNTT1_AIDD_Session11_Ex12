@@ -1,0 +1,19 @@
+✖ S2: hủy được lịch chưa bắt đầu (171.4886ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 276.1499
+
+✖ failing tests:
+
+test at tests\cancel.test.js:14:1
+✖ S2: hủy được lịch chưa bắt đầu (171.4886ms)
+  TypeError: Cannot read properties of undefined (reading 'id')
+      at TestContext.<anonymous> (tests/cancel.test.js:16:58)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)

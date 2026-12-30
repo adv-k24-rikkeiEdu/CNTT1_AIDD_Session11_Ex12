@@ -1,0 +1,13 @@
+✔ S1: đặt lịch sắp tới (237.0021ms)
+✔ S2: còn một phút thì hủy được (225.0777ms)
+✔ S3: đặt lại sau khi hủy (169.0752ms)
+✔ S4: đã bắt đầu một phút (210.6044ms)
+✔ S5: đúng phút bắt đầu (157.2214ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1122.9484
