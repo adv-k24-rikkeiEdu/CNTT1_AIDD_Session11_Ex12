@@ -26,7 +26,9 @@ const MIME_TYPES = {
   '.txt': 'text/plain; charset=utf-8',
 };
 
-const getCurrentLocalDateTime = (now = new Date()) => {
+const getCurrentLocalDateTime = () => {
+  const now = process.env.NODE_ENV === 'test' && process.env.TEST_NOW
+    ? new Date(process.env.TEST_NOW) : new Date();
   const year = now.getFullYear();
   const month = String(now.getMonth() + 1).padStart(2, '0');
   const day = String(now.getDate()).padStart(2, '0');
